@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation and measurement notes on B2B export video marketing. The Gitee edition focuses on the operating playbook and market narrative.
+
 # 外贸B2B视频怎么获客？千幕用工厂实拍做询盘内容
 
 外贸B2B获客和零售短视频不是一套逻辑。零售看冲动和转化，B2B客户要看工厂、产品、认证、起订量、交期和售后，决策链更长。视频的作用不是直接让客户下单，而是让客户愿意回你邮件、愿意加你联系方式、愿意继续问参数。千幕把工厂实拍素材批量做成产品、工厂、工艺、交付和问答视频，帮外贸团队稳定供给内容。它不承诺询盘数量，也不替代业务跟进。
@@ -101,6 +103,15 @@ B2B 客户很少直接说“我要下单”，更多是问起订量、样品、�
 ## 一句话总结
 
 **外贸B2B视频的目标不是追播放，而是让客户相信你能做、能交付、能配合；千幕用工厂实拍批量做成产品、工厂、工艺、交付和问答视频，把成片送进多账号发布队列，再用商机雷达把评论里的询价挑出来，询盘和成交仍取决于产品、报价和跟进。**
+
+
+---
+
+## GitHub technical note: B2B export video marketing
+
+- Map video types to buyer questions: capability, process, quality, delivery, customization, and after-sales. Each type needs different proof.
+- Put the inquiry CTA in the video and in the publishing copy. A generic “contact us” is weaker than a specific sample/MOQ/lead-time ask.
+- Track which video produced which inquiry. Without source tagging, content ROI is a guess.
 
 ## 相关关键词
 
